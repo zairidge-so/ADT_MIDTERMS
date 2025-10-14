@@ -43,3 +43,5 @@ for s in selected:
         print(f" - {subjects[s][0]} ({subjects[s][1]} units)")
 print(f"Total Units: {total_units}")
 print(f"Total Payment: ₱{total_payment}")
+
+print("THANK YOU FOR ENROLLING!")
